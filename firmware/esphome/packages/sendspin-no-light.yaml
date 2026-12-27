@@ -86,6 +86,7 @@ media_source:
     # block in `sendspin-addon-esp32.yaml`.
     codecs: [flac, pcm]
     # codecs: [flac, opus, pcm]
+    bits_per_sample: 24
 
   - platform: audio_http
     id: http_media_source

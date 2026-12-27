@@ -11,7 +11,7 @@
 
 substitutions:
   audio_buffer_duration: 100ms
-  bits_per_sample: 16
+  bits_per_sample: 16bit
 
 i2s_audio:
 - id: i2s_out
@@ -46,7 +46,7 @@ speaker:
     output_speaker: media_mixer_input
     task_stack_in_psram: ${task_stack_in_psram}
     sample_rate: 48000
-    bits_per_sample: ${bits_per_sample}bit
+    bits_per_sample: ${bits_per_sample}
 
   - platform: resampler
     id: announcement_resampling_speaker
