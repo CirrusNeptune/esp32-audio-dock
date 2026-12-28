@@ -86,6 +86,7 @@ media_source:
     # block in `sendspin-addon-esp32.yaml`.
     codecs: [flac, pcm]
     # codecs: [flac, opus, pcm]
+    sample_rate: 96000
     bits_per_sample: 24
 
   - platform: audio_http
@@ -117,10 +118,10 @@ media_player:
         - http_announcement_source
 
     media_pipeline:
-      speaker: media_resampling_speaker
+      speaker: media_mixer_input
       format: FLAC     # FLAC is the least processor intensive codec
       num_channels: 2
-      sample_rate: 48000
+      sample_rate: 96000
       sources:
         - sendspin_source
         - http_media_source
